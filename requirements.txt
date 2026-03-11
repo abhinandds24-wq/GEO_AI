@@ -1,0 +1,12 @@
+streamlit
+earthengine-api
+geemap
+openai
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+matplotlib
+scikit-learn
+requests
+tqdm
